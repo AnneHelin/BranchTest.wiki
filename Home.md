@@ -41,6 +41,7 @@ Funktio palauttaa arvolistan, virhekoodin ja virheilmoituksen
 2 | Loppumerkki puuttu | Viestiä ei ole luettu loppuun asti
 3 | Sanoma ei sisällä tarvittavaa dataa, viestissa ainoastaan varmiste | Data, varmistussumma tai erotin puuttuu.
 4 | Sanoma vahingoittunut, varmistussumma ei täsmää | Sanoma sisältö muuttunut siirron aikana
+
 Funktion toiminta
 
 ![Vuokaavio funktion toimininnasta]
